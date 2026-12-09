@@ -1,0 +1,5 @@
+texlive-luatex
+texlive-lang-japanese
+texlive-latex-recommended
+texlive-pictures
+latexmk

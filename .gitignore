@@ -1,0 +1,17 @@
+# LaTeX のビルド生成物
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+!example/example.pdf
+
+# 個人の写真・記入済みファイルを誤って公開しないため
+*.jpg
+*.jpeg
+*.png
+!photo_placeholder.png
+!example/example.png
+*.zip
